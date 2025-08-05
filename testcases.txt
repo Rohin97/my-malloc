@@ -1,0 +1,7 @@
+Workload E
+
+Stress testing to check for different sizes of singular congruent blocks being stored to memory's max. We included this to be sure that we could attempt to fill up memory as much as possible without it throwing any errors.
+
+Workload F
+
+Stress testing to check how far stack implementation could be stretched. We included this to test exactly how much we could fill up memory with congruent stack pushes before popping consecutively. We found that we could get to around 100 stack pushes before memory overloaded and we ran into buffer overflow issues.
